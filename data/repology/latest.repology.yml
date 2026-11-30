@@ -1,8 +1,32 @@
+- repo: aur
+  srcname: rustfs-git
+  binname: rustfs-git
+  visiblename: rustfs-git
+  version: 1.0.0.alpha.65.r3.gb47765b4
+  origversion: 1.0.0.alpha.65.r3.gb47765b4-1
+  status: rolling
+  summary: High-performance distributed object storage for MinIO alternative.
+  maintainers:
+    - cheatsc@aur
+  licenses:
+    - Apache-2.0
+- repo: aur
+  srcname: rustfs-bin
+  binname: rustfs-bin
+  visiblename: rustfs-bin
+  version: 1.0.7
+  origversion: 1.0.7-1
+  status: newest
+  summary: "\U0001F680 High-performance distributed object storage for MinIO alternative."
+  maintainers:
+    - quantulr@aur
+  licenses:
+    - Apache-2.0
 - repo: freebsd
   srcname: www/rustfs
   binname: rustfs
   visiblename: www/rustfs
-  version: 1.0.6
+  version: 1.0.7
   origversion: null
   status: newest
   summary: High-performance distributed S3-compatible object storage
@@ -32,31 +56,7 @@
   visiblename: rustfs
   version: 1.0.6
   origversion: 1.0.6-1
-  status: newest
-  summary: High-performance distributed object storage for MinIO alternative.
-  maintainers:
-    - cheatsc@aur
-  licenses:
-    - Apache-2.0
-- repo: aur
-  srcname: rustfs-bin
-  binname: rustfs-bin
-  visiblename: rustfs-bin
-  version: 1.0.6
-  origversion: 1.0.6-1
-  status: newest
-  summary: "\U0001F680 High-performance distributed object storage for MinIO alternative."
-  maintainers:
-    - quantulr@aur
-  licenses:
-    - Apache-2.0
-- repo: aur
-  srcname: rustfs-git
-  binname: rustfs-git
-  visiblename: rustfs-git
-  version: 1.0.0.alpha.65.r3.gb47765b4
-  origversion: 1.0.0.alpha.65.r3.gb47765b4-1
-  status: rolling
+  status: outdated
   summary: High-performance distributed object storage for MinIO alternative.
   maintainers:
     - cheatsc@aur
@@ -95,7 +95,7 @@
 - repo: nix_unstable
   srcname: rustfs
   visiblename: rustfs
-  version: 1.0.6
+  version: 1.0.7
   origversion: null
   status: newest
   summary: S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph
@@ -110,7 +110,7 @@
   visiblename: net/rustfs
   version: 1.0.6
   origversion: null
-  status: newest
+  status: outdated
   summary: High-performance, distributed object storage system
   maintainers:
     - pkgsrc-users@netbsd.org
@@ -119,7 +119,7 @@
 - repo: t2
   srcname: rustfs
   visiblename: rustfs
-  version: 1.0.6
+  version: 1.0.7
   origversion: null
   status: newest
   summary: High-performance distributed object storage
