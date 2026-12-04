@@ -1,39 +1,3 @@
-- repo: aur
-  srcname: rustfs-git
-  binname: rustfs-git
-  visiblename: rustfs-git
-  version: 1.0.0.alpha.65.r3.gb47765b4
-  origversion: 1.0.0.alpha.65.r3.gb47765b4-1
-  status: rolling
-  summary: High-performance distributed object storage for MinIO alternative.
-  maintainers:
-    - cheatsc@aur
-  licenses:
-    - Apache-2.0
-- repo: aur
-  srcname: rustfs-bin
-  binname: rustfs-bin
-  visiblename: rustfs-bin
-  version: 1.0.7
-  origversion: 1.0.7-1
-  status: newest
-  summary: "\U0001F680 High-performance distributed object storage for MinIO alternative."
-  maintainers:
-    - quantulr@aur
-  licenses:
-    - Apache-2.0
-- repo: freebsd
-  srcname: www/rustfs
-  binname: rustfs
-  visiblename: www/rustfs
-  version: 1.0.7
-  origversion: null
-  status: newest
-  summary: High-performance distributed S3-compatible object storage
-  maintainers:
-    - longros@freebsd.org
-  categories:
-    - www
 - repo: altsisyphus
   srcname: rustfs
   binnames:
@@ -62,6 +26,42 @@
     - cheatsc@aur
   licenses:
     - Apache-2.0
+- repo: aur
+  srcname: rustfs-bin
+  binname: rustfs-bin
+  visiblename: rustfs-bin
+  version: 1.0.7
+  origversion: 1.0.7-1
+  status: newest
+  summary: "\U0001F680 High-performance distributed object storage for MinIO alternative."
+  maintainers:
+    - quantulr@aur
+  licenses:
+    - Apache-2.0
+- repo: aur
+  srcname: rustfs-git
+  binname: rustfs-git
+  visiblename: rustfs-git
+  version: 1.0.0.alpha.65.r3.gb47765b4
+  origversion: 1.0.0.alpha.65.r3.gb47765b4-1
+  status: rolling
+  summary: High-performance distributed object storage for MinIO alternative.
+  maintainers:
+    - cheatsc@aur
+  licenses:
+    - Apache-2.0
+- repo: freebsd
+  srcname: www/rustfs
+  binname: rustfs
+  visiblename: www/rustfs
+  version: 1.0.7
+  origversion: null
+  status: newest
+  summary: High-performance distributed S3-compatible object storage
+  maintainers:
+    - longros@freebsd.org
+  categories:
+    - www
 - repo: msys2_clang64
   srcname: mingw-w64-rustfs
   binname: mingw-w64-clang-x86_64-rustfs
@@ -92,6 +92,18 @@
   summary: High-performance, memory-safe distributed object storage (mingw-w64)
   licenses:
     - spdx:Apache-2.0
+- repo: nix_stable_26_11
+  srcname: rustfs
+  visiblename: rustfs
+  version: 1.0.6
+  origversion: null
+  status: outdated
+  summary: S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph
+  maintainers:
+    - me@m4rc3l.de
+    - happy.plan4249@valkor.net
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: rustfs
   visiblename: rustfs
