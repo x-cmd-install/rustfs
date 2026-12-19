@@ -14,15 +14,15 @@ x install rustfs
 
 ## Code insight
 
-Total: **2,407,124** lines of code across **3655** files in the top 5 languages.
+Total: **2,422,242** lines of code across **3665** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 2,247,217 | 80,969 | 184,486 | 2957 |
+| Rust | 2,260,116 | 81,262 | 184,908 | 2964 |
 | Python | 80,916 | 1,583 | 9,226 | 217 |
 | Sh | 49,556 | 3,209 | 5,930 | 189 |
-| Json | 18,526 | 0 | 0 | 210 |
-| Toml | 5,236 | 1,263 | 573 | 82 |
+| Json | 20,744 | 0 | 0 | 213 |
+| Toml | 5,237 | 1,263 | 573 | 82 |
 
 ## Source
 
@@ -32,65 +32,60 @@ Total: **2,407,124** lines of code across **3655** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `1.1.0-preview.2` (2026-11-26)
-- **Last commit**: 2026-12-18
-- **Assets in release**: 24
+- **Latest**: `1.1.0` (2026-12-18)
+- **Last commit**: 2026-12-19
+- **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 37,353 · **Forks**: 1,756 · **Open issues**: 2,267 · **Contributors**: 246
+- **Stars**: 37,383 · **Forks**: 1,761 · **Open issues**: 2,270 · **Contributors**: 246
 
 ## Totals (cumulative)
 
-- **Releases**: 130 · **Merged PRs**: 7566 · **Open PRs**: 10 · **Closed issues**: 2172 · **Open issues**: 95 · **Commits**: 9240
+- **Releases**: 131 · **Merged PRs**: 7586 · **Open PRs**: 27 · **Closed issues**: 2235 · **Open issues**: 35 · **Commits**: 9260
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 3 | 912 | 10 | 78 | 60 | 1183 |
-| last60d | 2026-10-19 | 6 | 1520 | 10 | 191 | 90 | 2000 |
-| 90d | 2026-09-19 | 9 | 2026 | 10 | 326 | 93 | 2447 |
-| last180d | 2026-06-21 | 24 | 5619 | 10 | 880 | 94 | 5605 |
-| 360d | 2025-12-23 | 55 | 7120 | 10 | 1611 | 95 | 7098 |
-| last720d | 2024-12-28 | 100 | 7564 | 10 | 2169 | 95 | 8627 |
+| 30d | 2026-11-19 | 4 | 925 | 27 | 115 | 22 | 1203 |
+| last60d | 2026-10-20 | 7 | 1521 | 27 | 241 | 31 | 2020 |
+| 90d | 2026-09-20 | 10 | 2035 | 27 | 386 | 32 | 2467 |
+| last180d | 2026-06-22 | 25 | 5583 | 27 | 942 | 34 | 5625 |
+| 360d | 2025-12-24 | 56 | 7137 | 27 | 1673 | 35 | 7118 |
+| last720d | 2024-12-29 | 100 | 7584 | 27 | 2232 | 35 | 8641 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [rustfs-1.0.7.provenance.json](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-1.0.7.provenance.json) | 3.1 KiB | `other` |
-| [rustfs-1.0.7.sbom.cdx.json](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-1.0.7.sbom.cdx.json) | 335.3 KiB | `other` |
-| [rustfs-linux-aarch64-gnu-latest.zip](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-aarch64-gnu-latest.zip) | 117.0 MiB | `native/linux/arm64/glibc` |
-| [rustfs-linux-aarch64-gnu-v1.0.7.deb](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-aarch64-gnu-v1.0.7.deb) | 82.8 MiB | `native/linux/arm64/glibc` |
-| [rustfs-linux-aarch64-gnu-v1.0.7.rpm](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-aarch64-gnu-v1.0.7.rpm) | 114.4 MiB | `native/linux/arm64/glibc` |
-| [rustfs-linux-aarch64-gnu-v1.0.7.zip](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-aarch64-gnu-v1.0.7.zip) | 117.0 MiB | `native/linux/arm64/glibc` |
-| [rustfs-linux-aarch64-musl-latest.zip](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-aarch64-musl-latest.zip) | 98.7 MiB | `native/linux/arm64/musl` |
-| [rustfs-linux-aarch64-musl-v1.0.7.deb](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-aarch64-musl-v1.0.7.deb) | 71.8 MiB | `native/linux/arm64/musl` |
-| [rustfs-linux-aarch64-musl-v1.0.7.rpm](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-aarch64-musl-v1.0.7.rpm) | 98.4 MiB | `native/linux/arm64/musl` |
-| [rustfs-linux-aarch64-musl-v1.0.7.zip](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-aarch64-musl-v1.0.7.zip) | 98.7 MiB | `native/linux/arm64/musl` |
-| [rustfs-linux-x86_64-gnu-latest.zip](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-x86_64-gnu-latest.zip) | 120.9 MiB | `native/linux/x64/glibc` |
-| [rustfs-linux-x86_64-gnu-v1.0.7.deb](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-x86_64-gnu-v1.0.7.deb) | 84.9 MiB | `native/linux/x64/glibc` |
-| [rustfs-linux-x86_64-gnu-v1.0.7.rpm](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-x86_64-gnu-v1.0.7.rpm) | 117.7 MiB | `native/linux/x64/glibc` |
-| [rustfs-linux-x86_64-gnu-v1.0.7.zip](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-x86_64-gnu-v1.0.7.zip) | 120.9 MiB | `native/linux/x64/glibc` |
-| [rustfs-linux-x86_64-musl-latest.zip](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-x86_64-musl-latest.zip) | 107.2 MiB | `native/linux/x64/musl` |
-| [rustfs-linux-x86_64-musl-v1.0.7.deb](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-x86_64-musl-v1.0.7.deb) | 77.1 MiB | `native/linux/x64/musl` |
-| [rustfs-linux-x86_64-musl-v1.0.7.rpm](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-x86_64-musl-v1.0.7.rpm) | 106.4 MiB | `native/linux/x64/musl` |
-| [rustfs-linux-x86_64-musl-v1.0.7.zip](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-x86_64-musl-v1.0.7.zip) | 107.2 MiB | `native/linux/x64/musl` |
-| [rustfs-macos-aarch64-latest.zip](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-macos-aarch64-latest.zip) | 95.8 MiB | `native/darwin/arm64` |
-| [rustfs-macos-aarch64-v1.0.7.zip](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-macos-aarch64-v1.0.7.zip) | 95.8 MiB | `native/darwin/arm64` |
-| [rustfs-windows-x86_64-latest.zip](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-windows-x86_64-latest.zip) | 116.0 MiB | `native/win/x64` |
-| [rustfs-windows-x86_64-v1.0.7.zip](https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-windows-x86_64-v1.0.7.zip) | 116.0 MiB | `native/win/x64` |
-| [SHA256SUMS](https://github.com/rustfs/rustfs/releases/download/1.0.7/SHA256SUMS) | 2.0 KiB | `other` |
-| [SHA512SUMS](https://github.com/rustfs/rustfs/releases/download/1.0.7/SHA512SUMS) | 3.2 KiB | `other` |
-
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/rustfs). **5** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.0.7` | ✅ latest |
+| [release-evidence.zip](https://github.com/rustfs/rustfs/releases/download/1.1.0/release-evidence.zip) | 139.1 KiB | `other` |
+| [release-manifest.json](https://github.com/rustfs/rustfs/releases/download/1.1.0/release-manifest.json) | 29.1 KiB | `other` |
+| [rustfs-1.1.0.provenance.json](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-1.1.0.provenance.json) | 6.6 KiB | `other` |
+| [rustfs-1.1.0.sbom.cdx.json](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-1.1.0.sbom.cdx.json) | 373.3 KiB | `other` |
+| [rustfs-1.1.0.tgz](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-1.1.0.tgz) | 33.7 KiB | `native/unknown` |
+| [rustfs-linux-aarch64-gnu-latest.zip](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-gnu-latest.zip) | 223.3 MiB | `native/linux/arm64/glibc` |
+| [rustfs-linux-aarch64-gnu-v1.1.0.deb](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-gnu-v1.1.0.deb) | 146.0 MiB | `native/linux/arm64/glibc` |
+| [rustfs-linux-aarch64-gnu-v1.1.0.rpm](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-gnu-v1.1.0.rpm) | 217.1 MiB | `native/linux/arm64/glibc` |
+| [rustfs-linux-aarch64-gnu-v1.1.0.zip](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-gnu-v1.1.0.zip) | 223.3 MiB | `native/linux/arm64/glibc` |
+| [rustfs-linux-aarch64-musl-latest.zip](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-musl-latest.zip) | 216.6 MiB | `native/linux/arm64/musl` |
+| [rustfs-linux-aarch64-musl-v1.1.0.deb](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-musl-v1.1.0.deb) | 145.2 MiB | `native/linux/arm64/musl` |
+| [rustfs-linux-aarch64-musl-v1.1.0.rpm](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-musl-v1.1.0.rpm) | 215.7 MiB | `native/linux/arm64/musl` |
+| [rustfs-linux-aarch64-musl-v1.1.0.zip](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-musl-v1.1.0.zip) | 216.6 MiB | `native/linux/arm64/musl` |
+| [rustfs-linux-x86_64-gnu-latest.zip](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-gnu-latest.zip) | 228.7 MiB | `native/linux/x64/glibc` |
+| [rustfs-linux-x86_64-gnu-v1.1.0.deb](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-gnu-v1.1.0.deb) | 148.7 MiB | `native/linux/x64/glibc` |
+| [rustfs-linux-x86_64-gnu-v1.1.0.rpm](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-gnu-v1.1.0.rpm) | 222.1 MiB | `native/linux/x64/glibc` |
+| [rustfs-linux-x86_64-gnu-v1.1.0.zip](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-gnu-v1.1.0.zip) | 228.7 MiB | `native/linux/x64/glibc` |
+| [rustfs-linux-x86_64-musl-latest.zip](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-musl-latest.zip) | 244.8 MiB | `native/linux/x64/musl` |
+| [rustfs-linux-x86_64-musl-v1.1.0.deb](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-musl-v1.1.0.deb) | 153.3 MiB | `native/linux/x64/musl` |
+| [rustfs-linux-x86_64-musl-v1.1.0.rpm](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-musl-v1.1.0.rpm) | 242.7 MiB | `native/linux/x64/musl` |
+| [rustfs-linux-x86_64-musl-v1.1.0.zip](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-musl-v1.1.0.zip) | 244.8 MiB | `native/linux/x64/musl` |
+| [rustfs-macos-aarch64-latest.zip](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-macos-aarch64-latest.zip) | 205.8 MiB | `native/darwin/arm64` |
+| [rustfs-macos-aarch64-v1.1.0.zip](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-macos-aarch64-v1.1.0.zip) | 205.8 MiB | `native/darwin/arm64` |
+| [rustfs-windows-x86_64-latest.zip](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-windows-x86_64-latest.zip) | 212.3 MiB | `native/win/x64` |
+| [rustfs-windows-x86_64-v1.1.0.zip](https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-windows-x86_64-v1.1.0.zip) | 212.3 MiB | `native/win/x64` |
+| [SHA256SUMS](https://github.com/rustfs/rustfs/releases/download/1.1.0/SHA256SUMS) | 2.3 KiB | `other` |
+| [SHA512SUMS](https://github.com/rustfs/rustfs/releases/download/1.1.0/SHA512SUMS) | 3.8 KiB | `other` |
 
 ## Improve this data
 
@@ -101,4 +96,4 @@ Install metadata for rustfs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:05:26Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:01:38Z._
