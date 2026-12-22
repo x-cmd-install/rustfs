@@ -1,3 +1,15 @@
+- repo: pkgsrc_current
+  srcname: net/rustfs
+  binname: rustfs
+  visiblename: net/rustfs
+  version: 1.0.7
+  origversion: null
+  status: outdated
+  summary: High-performance, distributed object storage system
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - net
 - repo: altsisyphus
   srcname: rustfs
   binnames:
@@ -30,8 +42,8 @@
   srcname: rustfs-bin
   binname: rustfs-bin
   visiblename: rustfs-bin
-  version: 1.0.7
-  origversion: 1.0.7-1
+  version: 1.1.0
+  origversion: 1.1.0-2
   status: newest
   summary: "\U0001F680 High-performance distributed object storage for MinIO alternative."
   maintainers:
@@ -54,8 +66,8 @@
   srcname: www/rustfs
   binname: rustfs
   visiblename: www/rustfs
-  version: 1.0.7
-  origversion: 1.0.7_1
+  version: 1.1.0
+  origversion: null
   status: newest
   summary: High-performance distributed S3-compatible object storage
   maintainers:
@@ -109,31 +121,19 @@
   visiblename: rustfs
   version: 1.0.7
   origversion: null
-  status: newest
+  status: outdated
   summary: S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph
   maintainers:
     - me@m4rc3l.de
     - happy.plan4249@valkor.net
   licenses:
     - Apache-2.0
-- repo: pkgsrc_current
-  srcname: net/rustfs
-  binname: rustfs
-  visiblename: net/rustfs
-  version: 1.0.7
-  origversion: null
-  status: newest
-  summary: High-performance, distributed object storage system
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - net
 - repo: t2
   srcname: rustfs
   visiblename: rustfs
   version: 1.0.7
   origversion: null
-  status: newest
+  status: outdated
   summary: High-performance distributed object storage
   maintainers:
     - rene@exactco.de
