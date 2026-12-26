@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 142426,
       "digest": "sha256:0b9dc593b3a2ea2b5f584a0a7f6721d4f214c0ebaf06b2ba18fffee14f0696b5",
-      "download_count": 82,
+      "download_count": 91,
       "created_at": "2026-12-18T21:56:10Z",
       "updated_at": "2026-12-18T21:56:11Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/release-evidence.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 29819,
       "digest": "sha256:2cd7b4fd9513ea42401bb0f4ec3ce2413c74bf0e755c104408feff64b02b4d75",
-      "download_count": 211,
+      "download_count": 244,
       "created_at": "2026-12-18T21:56:01Z",
       "updated_at": "2026-12-18T21:56:01Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/release-manifest.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 6779,
       "digest": "sha256:a145df9f6578992d4158f1f5b82c596b5b5619d8bd18da6a1c2a9c4e36ce8fbc",
-      "download_count": 91,
+      "download_count": 113,
       "created_at": "2026-12-18T21:56:05Z",
       "updated_at": "2026-12-18T21:56:05Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-1.1.0.provenance.json"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 382305,
       "digest": "sha256:c9688156ca22d5451f3e0f3b1a4f29fb7fbbc8a3edfec541f9dde10713331c23",
-      "download_count": 152,
+      "download_count": 189,
       "created_at": "2026-12-18T21:56:10Z",
       "updated_at": "2026-12-18T21:56:11Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-1.1.0.sbom.cdx.json"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 34532,
       "digest": "sha256:5d476dd8327d0a2d25d1c4483c512fd54f1aa766040f617a80933930146196db",
-      "download_count": 66,
+      "download_count": 76,
       "created_at": "2026-12-18T21:56:10Z",
       "updated_at": "2026-12-18T21:56:10Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-1.1.0.tgz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 234101225,
       "digest": "sha256:67833de34dfd5c33f88e852c57fc50749e553b6c4efb4d2f324f7ed44592eb5e",
-      "download_count": 33,
+      "download_count": 37,
       "created_at": "2026-12-18T22:02:53Z",
       "updated_at": "2026-12-18T22:04:44Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-gnu-latest.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 153126454,
       "digest": "sha256:bd4e0e18980d0b152b63cf3b0fcf132589ebd2639110fa7be77b21513ee4e8ba",
-      "download_count": 76,
+      "download_count": 80,
       "created_at": "2026-12-18T21:56:14Z",
       "updated_at": "2026-12-18T21:57:26Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-gnu-v1.1.0.deb"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 227619754,
       "digest": "sha256:7a82ddb13cc2f51412a0209b842dde9d09f16920c383123ad6e1f6c6cd4f671f",
-      "download_count": 48,
+      "download_count": 53,
       "created_at": "2026-12-18T22:00:58Z",
       "updated_at": "2026-12-18T22:02:42Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-gnu-v1.1.0.rpm"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 234101225,
       "digest": "sha256:67833de34dfd5c33f88e852c57fc50749e553b6c4efb4d2f324f7ed44592eb5e",
-      "download_count": 203,
+      "download_count": 235,
       "created_at": "2026-12-18T22:02:54Z",
       "updated_at": "2026-12-18T22:04:47Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-gnu-v1.1.0.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 227168757,
       "digest": "sha256:5677ac0ffcfbdf25a43242194afbe9d0f5f36a3f9d834deb75f3571b60cde1c5",
-      "download_count": 36,
+      "download_count": 46,
       "created_at": "2026-12-18T22:00:59Z",
       "updated_at": "2026-12-18T22:02:49Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-musl-latest.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 152289798,
       "digest": "sha256:05dd3d1c553d474b181028961bd1ec0a01d8aedc42a6dd1fdedf885ec35ac053",
-      "download_count": 35,
+      "download_count": 37,
       "created_at": "2026-12-18T21:56:14Z",
       "updated_at": "2026-12-18T21:57:21Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-musl-v1.1.0.deb"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 226159981,
       "digest": "sha256:8ec6ebb6974a6f323d581e22198355aa67d0188d170d56044dba70df78a0ca1f",
-      "download_count": 60,
+      "download_count": 61,
       "created_at": "2026-12-18T21:59:10Z",
       "updated_at": "2026-12-18T22:00:52Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-musl-v1.1.0.rpm"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 227168757,
       "digest": "sha256:5677ac0ffcfbdf25a43242194afbe9d0f5f36a3f9d834deb75f3571b60cde1c5",
-      "download_count": 210,
+      "download_count": 248,
       "created_at": "2026-12-18T22:00:59Z",
       "updated_at": "2026-12-18T22:02:45Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-musl-v1.1.0.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 239850164,
       "digest": "sha256:09ff3c593fea638645f071605716335203fc10c4fa6ee7b3855dc3be14819068",
-      "download_count": 268,
+      "download_count": 309,
       "created_at": "2026-12-18T22:04:52Z",
       "updated_at": "2026-12-18T22:07:15Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-gnu-latest.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 155880298,
       "digest": "sha256:a8a36ec76297b852d129b32558c61209c8beec77ec23e64d59c331b876471e02",
-      "download_count": 438,
+      "download_count": 505,
       "created_at": "2026-12-18T21:56:14Z",
       "updated_at": "2026-12-18T21:57:31Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-gnu-v1.1.0.deb"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 232866987,
       "digest": "sha256:1b82d56d7dc149714958e4d8a96e43476dcc622ac0b1d4c4e29816052c7a4a7c",
-      "download_count": 147,
+      "download_count": 153,
       "created_at": "2026-12-18T22:02:53Z",
       "updated_at": "2026-12-18T22:04:29Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-gnu-v1.1.0.rpm"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 239850164,
       "digest": "sha256:09ff3c593fea638645f071605716335203fc10c4fa6ee7b3855dc3be14819068",
-      "download_count": 1948,
+      "download_count": 2295,
       "created_at": "2026-12-18T22:04:53Z",
       "updated_at": "2026-12-18T22:07:03Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-gnu-v1.1.0.zip"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 256709128,
       "digest": "sha256:13774255d281bd54e0b8d44c63dc9e6923b64fe347eedfd23a2177733a108018",
-      "download_count": 303,
+      "download_count": 352,
       "created_at": "2026-12-18T22:07:20Z",
       "updated_at": "2026-12-18T22:08:46Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-musl-latest.zip"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 160704414,
       "digest": "sha256:0d3c6e8e63d0fa39120d33473deced94ad471240e8d22206ef2f4088f37e489b",
-      "download_count": 243,
+      "download_count": 283,
       "created_at": "2026-12-18T21:57:35Z",
       "updated_at": "2026-12-18T21:58:50Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-musl-v1.1.0.deb"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 254516099,
       "digest": "sha256:1424481f1f7358f34a29d4950c9b9618eff4f215d01f6a2656b9d139087eca77",
-      "download_count": 111,
+      "download_count": 140,
       "created_at": "2026-12-18T22:04:52Z",
       "updated_at": "2026-12-18T22:07:08Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-musl-v1.1.0.rpm"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 256709128,
       "digest": "sha256:13774255d281bd54e0b8d44c63dc9e6923b64fe347eedfd23a2177733a108018",
-      "download_count": 1843,
+      "download_count": 2372,
       "created_at": "2026-12-18T22:07:20Z",
       "updated_at": "2026-12-18T22:08:50Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-musl-v1.1.0.zip"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 215761589,
       "digest": "sha256:952482d9a68feab924efd9e42ca6c7eecca3235c53f424a1b97a12c63662efb4",
-      "download_count": 81,
+      "download_count": 91,
       "created_at": "2026-12-18T21:57:36Z",
       "updated_at": "2026-12-18T21:59:05Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-macos-aarch64-latest.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 215761589,
       "digest": "sha256:952482d9a68feab924efd9e42ca6c7eecca3235c53f424a1b97a12c63662efb4",
-      "download_count": 884,
+      "download_count": 1030,
       "created_at": "2026-12-18T21:57:35Z",
       "updated_at": "2026-12-18T21:59:07Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-macos-aarch64-v1.1.0.zip"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 222638299,
       "digest": "sha256:4252b25f06682cd08de9b4a97ed5aed95dad3fa0c8cb0cf46b7f08a7276ac664",
-      "download_count": 190,
+      "download_count": 213,
       "created_at": "2026-12-18T21:59:11Z",
       "updated_at": "2026-12-18T22:00:54Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-windows-x86_64-latest.zip"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 222638299,
       "digest": "sha256:4252b25f06682cd08de9b4a97ed5aed95dad3fa0c8cb0cf46b7f08a7276ac664",
-      "download_count": 1578,
+      "download_count": 1879,
       "created_at": "2026-12-18T21:59:11Z",
       "updated_at": "2026-12-18T22:00:54Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-windows-x86_64-v1.1.0.zip"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 2384,
       "digest": "sha256:d0e4061aa685a09245710bbc0df1ca9ac76e771b2b5ca50cb24d50c60117ea1e",
-      "download_count": 1344,
+      "download_count": 1548,
       "created_at": "2026-12-18T21:56:05Z",
       "updated_at": "2026-12-18T21:56:05Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/SHA256SUMS"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 3920,
       "digest": "sha256:446ffef9a5eb9df63563aa700619e5401fd548bf1ed57416582cad9083e5ff50",
-      "download_count": 49,
+      "download_count": 53,
       "created_at": "2026-12-18T21:56:05Z",
       "updated_at": "2026-12-18T21:56:05Z",
       "browser_download_url": "https://github.com/rustfs/rustfs/releases/download/1.1.0/SHA512SUMS"
