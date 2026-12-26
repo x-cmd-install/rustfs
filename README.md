@@ -14,13 +14,13 @@ x install rustfs
 
 ## Code insight
 
-Total: **2,543,030** lines of code across **3746** files in the top 5 languages.
+Total: **2,564,165** lines of code across **3753** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 2,375,698 | 84,569 | 191,763 | 3025 |
-| Python | 83,912 | 1,651 | 9,599 | 225 |
-| Sh | 49,729 | 3,221 | 5,948 | 190 |
+| Rust | 2,396,033 | 85,010 | 192,830 | 3030 |
+| Python | 84,230 | 1,654 | 9,634 | 226 |
+| Sh | 50,071 | 3,237 | 5,973 | 191 |
 | Json | 22,689 | 0 | 0 | 224 |
 | Toml | 5,299 | 1,264 | 584 | 82 |
 
@@ -33,27 +33,27 @@ Total: **2,543,030** lines of code across **3746** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.1.0` (2026-12-18)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-26
 - **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 37,540 · **Forks**: 1,779 · **Open issues**: 2,297 · **Contributors**: 253
+- **Stars**: 37,568 · **Forks**: 1,781 · **Open issues**: 2,302 · **Contributors**: 256
 
 ## Totals (cumulative)
 
-- **Releases**: 131 · **Merged PRs**: 7834 · **Open PRs**: 30 · **Closed issues**: 2262 · **Open issues**: 35 · **Commits**: 9524
+- **Releases**: 131 · **Merged PRs**: 7851 · **Open PRs**: 25 · **Closed issues**: 2264 · **Open issues**: 38 · **Commits**: 9555
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 4 | 1091 | 30 | 125 | 22 | 1051 |
-| last60d | 2026-10-26 | 6 | 1575 | 30 | 237 | 30 | 2091 |
-| 90d | 2026-09-26 | 10 | 2211 | 30 | 388 | 31 | 2666 |
-| last180d | 2026-06-28 | 25 | 5594 | 30 | 953 | 34 | 5631 |
-| 360d | 2025-12-30 | 55 | 7365 | 30 | 1675 | 35 | 7361 |
-| last720d | 2025-01-04 | 100 | 7832 | 30 | 2258 | 35 | 8878 |
+| 30d | 2026-11-26 | 4 | 1081 | 25 | 122 | 25 | 1082 |
+| last60d | 2026-10-27 | 6 | 1553 | 25 | 233 | 33 | 2122 |
+| 90d | 2026-09-27 | 10 | 2202 | 25 | 386 | 34 | 2697 |
+| last180d | 2026-06-29 | 25 | 5542 | 25 | 953 | 37 | 5662 |
+| 360d | 2025-12-31 | 54 | 7381 | 25 | 1669 | 38 | 7392 |
+| last720d | 2025-01-05 | 100 | 7849 | 25 | 2260 | 38 | 8909 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for rustfs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:46:13Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:42:13Z._
