@@ -1,3 +1,15 @@
+- repo: vaur
+  srcname: rustfs
+  binname: rustfs
+  visiblename: rustfs
+  version: 1.0.6
+  origversion: 1.0.6-1
+  status: outdated
+  summary: High-performance distributed object storage for MinIO alternative.
+  maintainers:
+    - cheatsc@aur
+  licenses:
+    - Apache-2.0
 - repo: altsisyphus
   srcname: rustfs
   binnames:
@@ -66,9 +78,9 @@
   srcname: mingw-w64-rustfs
   binname: mingw-w64-clang-x86_64-rustfs
   visiblename: mingw-w64-clang-x86_64-rustfs
-  version: 1.0.5
-  origversion: 1.0.5-1
-  status: outdated
+  version: 1.1.0
+  origversion: 1.1.0-2
+  status: newest
   summary: High-performance, memory-safe distributed object storage (mingw-w64)
   licenses:
     - spdx:Apache-2.0
@@ -76,9 +88,9 @@
   srcname: mingw-w64-rustfs
   binname: mingw-w64-clang-aarch64-rustfs
   visiblename: mingw-w64-clang-aarch64-rustfs
-  version: 1.0.5
-  origversion: 1.0.5-1
-  status: outdated
+  version: 1.1.0
+  origversion: 1.1.0-2
+  status: newest
   summary: High-performance, memory-safe distributed object storage (mingw-w64)
   licenses:
     - spdx:Apache-2.0
@@ -86,9 +98,9 @@
   srcname: mingw-w64-rustfs
   binname: mingw-w64-ucrt-x86_64-rustfs
   visiblename: mingw-w64-ucrt-x86_64-rustfs
-  version: 1.0.5
-  origversion: 1.0.5-1
-  status: outdated
+  version: 1.1.0
+  origversion: 1.1.0-2
+  status: newest
   summary: High-performance, memory-safe distributed object storage (mingw-w64)
   licenses:
     - spdx:Apache-2.0
@@ -107,9 +119,9 @@
 - repo: nix_unstable
   srcname: rustfs
   visiblename: rustfs
-  version: 1.0.7
+  version: 1.1.0
   origversion: null
-  status: outdated
+  status: newest
   summary: S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph
   maintainers:
     - me@m4rc3l.de
@@ -131,9 +143,9 @@
 - repo: t2
   srcname: rustfs
   visiblename: rustfs
-  version: 1.0.7
+  version: 1.1.0
   origversion: null
-  status: outdated
+  status: newest
   summary: High-performance distributed object storage
   maintainers:
     - rene@exactco.de
@@ -141,18 +153,6 @@
     - APL
   categories:
     - extra/filesystem
-- repo: vaur
-  srcname: rustfs
-  binname: rustfs
-  visiblename: rustfs
-  version: 1.0.6
-  origversion: 1.0.6-1
-  status: outdated
-  summary: High-performance distributed object storage for MinIO alternative.
-  maintainers:
-    - cheatsc@aur
-  licenses:
-    - Apache-2.0
 - repo: vaur
   srcname: rustfs-bin
   binname: rustfs-bin
