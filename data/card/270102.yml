@@ -1,0 +1,227 @@
+about:
+  description: "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph."
+  license: Apache-2.0
+  homepage: https://rustfs.com/download/
+  head: 8df6deb
+  archived: false
+  latestVersion: "1.1.0"
+  latestRelease: "1.1.0"
+  latestPrerelease: "1.1.0-preview.2"
+  collectedAt: 2027-01-02T05:56:26Z
+timeline:
+  created: 2023-11-23
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-18
+  lastRelease: 2026-12-18
+  lastPrerelease: 2026-12-17
+popularity:
+  star: 37768
+  watcher: 97
+  fork: 1799
+  release: 131
+  contributor: 261
+  pullRequest: 8615
+  issue: 2328
+language:
+  Rust: 127292182
+  Python: 4912862
+  Shell: 2457940
+  Makefile: 35166
+  PowerShell: 24440
+  Go Template: 22572
+  Nix: 14373
+  Dockerfile: 13144
+  Just: 9351
+  C++: 8043
+  C: 3068
+  jq: 844
+  M4: 156
+totalBytes: 134794141
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 3
+    mergedPR: 1203
+    openPR: 30
+    closedIssue: 106
+    openIssue: 24
+    commit: 1194
+  last60d:
+    since: 2026-11-03
+    release: 6
+    mergedPR: 1771
+    openPR: 30
+    closedIssue: 237
+    openIssue: 32
+    commit: 2311
+  last90d:
+    since: 2026-10-04
+    release: 9
+    mergedPR: 2375
+    openPR: 30
+    closedIssue: 387
+    openIssue: 34
+    commit: 2874
+  last180d:
+    since: 2026-07-06
+    release: 25
+    mergedPR: 5632
+    openPR: 30
+    closedIssue: 967
+    openIssue: 37
+    commit: 5741
+  last360d:
+    since: 2026-01-07
+    release: 54
+    mergedPR: 7654
+    openPR: 30
+    closedIssue: 1655
+    openIssue: 38
+    commit: 7661
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 8161
+    openPR: 30
+    closedIssue: 2286
+    openIssue: 38
+    commit: 9208
+total:
+  release: 131
+  mergedPR: 8163
+  openPR: 30
+  closedIssue: 2290
+  openIssue: 38
+  commit: 9865
+---
+path: /home/runner/.x-repo/github.com/rustfs/rustfs
+collectedAt: 2027-01-02T05:57:12Z
+loc:
+  Rust:
+    code: 2630803
+    comments: 92012
+    blanks: 206321
+    files: 3533
+  Python:
+    code: 87619
+    comments: 1695
+    blanks: 9975
+    files: 236
+  Json:
+    code: 54202
+    comments: 0
+    blanks: 0
+    files: 270
+  Sh:
+    code: 53169
+    comments: 3381
+    blanks: 6147
+    files: 193
+  Toml:
+    code: 5655
+    comments: 1271
+    blanks: 635
+    files: 83
+  Yaml:
+    code: 2503
+    comments: 333
+    blanks: 79
+    files: 31
+  Protobuf:
+    code: 1304
+    comments: 134
+    blanks: 241
+    files: 1
+  Pan:
+    code: 559
+    comments: 0
+    blanks: 37
+    files: 1
+  PowerShell:
+    code: 444
+    comments: 106
+    blanks: 37
+    files: 2
+  Xml:
+    code: 404
+    comments: 0
+    blanks: 1
+    files: 109
+  Nix:
+    code: 372
+    comments: 45
+    blanks: 58
+    files: 3
+  Go:
+    code: 162
+    comments: 16
+    blanks: 15
+    files: 1
+  Dockerfile:
+    code: 139
+    comments: 29
+    blanks: 30
+    files: 2
+  Cpp:
+    code: 115
+    comments: 15
+    blanks: 13
+    files: 1
+  RPMSpecfile:
+    code: 101
+    comments: 3
+    blanks: 35
+    files: 1
+  C:
+    code: 77
+    comments: 7
+    blanks: 8
+    files: 2
+  Makefile:
+    code: 54
+    comments: 16
+    blanks: 18
+    files: 1
+  CHeader:
+    code: 24
+    comments: 13
+    blanks: 3
+    files: 1
+  Hex:
+    code: 10
+    comments: 0
+    blanks: 0
+    files: 10
+  Sql:
+    code: 5
+    comments: 0
+    blanks: 0
+    files: 5
+  FlatBuffers:
+    code: 4
+    comments: 0
+    blanks: 1
+    files: 1
+  Html:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 24817
+    blanks: 9863
+    files: 299
+  Text:
+    code: 0
+    comments: 1473
+    blanks: 52
+    files: 89
+total:
+  code: 2840777
+  comments: 199403
+  blanks: 240496
+  files: 4876
+---
+
+---
